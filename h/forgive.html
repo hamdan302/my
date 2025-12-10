@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forgive Me — Hamdan ❤️ Wareesha</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b);
+        font-family: "Poppins";
+        color: white;
+        text-align: center;
+        animation: fade 1.5s ease;
+      }
+
+      /* Heart Beat Animation */
+      .heart {
+        font-size: 3rem;
+        animation: beat 1s infinite;
+        margin-top: 20px;
+      }
+
+      @keyframes beat {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.3);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      /* Animated Sorry Text */
+      .sorry {
+        font-size: 2rem;
+        font-weight: 600;
+        animation: glow 2s infinite;
+        margin-top: 25px;
+      }
+      @keyframes glow {
+        0% {
+          text-shadow: 0 0 10px #fff;
+        }
+        50% {
+          text-shadow: 0 0 25px #ff2b7f;
+        }
+        100% {
+          text-shadow: 0 0 10px #fff;
+        }
+      }
+      @keyframes fade {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      .box {
+        background: #ffffff22;
+        width: 80%;
+        margin: 60px auto;
+        padding: 25px;
+        border-radius: 20px;
+        backdrop-filter: blur(6px);
+        animation: slide 1.2s ease;
+      }
+      @keyframes slide {
+        from {
+          transform: translateY(40px);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="margin-top: 40px">Hamdan ❤️ Wareesha — Forgive Me</h1>
+
+    <div class="heart">❤️</div>
+    <div class="sorry">I Am Sorry...</div>
+
+    <div class="box">
+      <h2>میں بھی ناراض ہوں… تم بھی ناراض ہو…</h2>
+      <p style="font-size: 1.2rem; line-height: 1.7">
+        مگر ایک بات دل سے سنتی جان…<br /><br />
+        ناراضیاں تو پیار میں ہوتی رہتی ہیں، مگر دل سے دل کا رشتہ کبھی نہیں
+        ٹوٹتا…<br /><br />
+        میں بھی تمہیں یاد کرتا ہوں… تم بھی مجھے یاد کرتی ہو…<br />
+        چلیں آج ساری غلط فہمیاں ختم کرتے ہیں…
+      </p>
+    </div>
+
+    <div class="box">
+      <h2>میری ایک چھوٹی سی خواہش…</h2>
+      <p style="font-size: 1.2rem; line-height: 1.7">
+        آؤ پھر سے شروع کرتے ہیں… مسکراہٹوں سے… محبت سے… اور ایک دوسرے کی قدر سے…
+        میں تم سے پیار کرتا ہوں — اور یہ کبھی نہیں بدلے گا۔
+      </p>
+    </div>
+    <style>
+    .btn {
+      display: inline-block;
+      margin: 40px auto;
+      padding: 15px 30px;
+      background: #ff2b7f;
+      color: white;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 30px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 4px 15px #ff2b7f88;
+      transition: 0.3s;
+    }
+    </style>
+
+         <!-- Forgive Me Button with Confetti -->
+<a href="#" class="btn" id="comeBackBtn">Come Back to Me ❤️</a>
+
+<!-- Confetti Container -->
+<div id="confetti-wrapper" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;overflow:hidden;"></div>
+
+<script>
+const btn = document.getElementById('comeBackBtn');
+const wrapper = document.getElementById('confetti-wrapper');
+
+btn.addEventListener('click', function(e){
+    e.preventDefault(); // prevent default anchor jump
+
+    for(let i=0; i<100; i++){ // number of confetti pieces
+        const confetti = document.createElement('div');
+        confetti.style.position = 'absolute';
+        confetti.style.width = confetti.style.height = Math.random()*8 + 6 + 'px';
+        confetti.style.background = `hsl(${Math.random()*360}, 100%, 60%)`;
+        confetti.style.left = Math.random()*window.innerWidth + 'px';
+        confetti.style.top = '-20px';
+        confetti.style.opacity = Math.random();
+        confetti.style.borderRadius = '50%';
+        confetti.style.pointerEvents = 'none';
+        confetti.style.transform = `rotate(${Math.random()*360}deg)`;
+        confetti.style.transition = 'transform 3s linear, top 3s linear';
+
+        wrapper.appendChild(confetti);
+
+        // Animate falling
+        setTimeout(()=>{
+            confetti.style.top = window.innerHeight + 'px';
+            confetti.style.transform += ' rotate(720deg)';
+        }, 50);
+
+        // Remove after animation
+        setTimeout(()=>{ wrapper.removeChild(confetti); }, 3050);
+    }
+});
+</script>
+
+  </body>
+</html>

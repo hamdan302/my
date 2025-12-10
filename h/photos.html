@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Hamdan ❤️ Wareesha</title>
+  <style>
+    body{
+      margin:0; padding:0;
+      background:#111;
+      color:white;
+      font-family:'Poppins';
+      text-align:center;
+    }
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:12px;
+      padding:20px;
+      animation: fade 1.5s ease;
+    }
+    img{
+      width:80%; height:150;
+      object-fit:cover;
+      border-radius:12px;
+      transition:0.3s;
+    }
+    img:hover{ transform: scale(1.1); }
+    @keyframes fade{ from{opacity:0;} to{opacity:1;} }
+  </style>
+</head>
+<body>
+  <h1 style="padding:20px;">Hamdan ❤️ Wareesha — Gallery</h1>
+
+  <div class="gallery">
+    <img src="images/img 2.jpg" alt="photo2">
+    <img src="images/ham 1.png" alt="photo6" height="650">
+    <img src="images/img 4.jpg" alt="photo1">
+    <img src="images/img 1.jpg" alt="photo4" height="600">
+    <img src="images/hamdan.jpeg" alt="photo1" height="600">
+    <img src="images/img 3.jpg" alt="photo3">
+    <img src="images/img 7.jpg" alt="photo7" height="600">
+    <img src="images/ham 2.jpg" alt="photo9" height="600">
+    <img src="images/img 8.jpg" alt="photo8">
+    <img src="images/img 6.jpg" alt="photo10">
+    <img src="images/ham 3.png" alt="photo10">
+    <img src="images/img 5.jpg" alt="photo5">
+  </div>
+</body>
+</html>
